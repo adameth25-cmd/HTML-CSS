@@ -1,0 +1,22 @@
+body{
+background-color: lightseagreen;}
+p{
+    font-size: 28px;
+    color: #333;
+    font-weight: bold;
+    text-align: center;
+}
+
+.info-box{
+    padding: 20px;
+    border: 2px solid lightblue;
+    margin: 20px;
+    font-size: 18px;
+}
+
+#title{
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: whitesmoke;
+}
